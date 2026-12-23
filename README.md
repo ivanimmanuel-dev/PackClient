@@ -90,6 +90,8 @@ The optional [synthetic IPC kit](docs/screenshot-ipc-validation.md) exercises th
 
 The repository includes experimental Sigma and Suricata detections, plus separate YARA rules for the recovered Launcher and Core. Tests run each rule through its native engine, and the YARA rules were also checked against recovered binaries and memory mappings. Production detection and false-positive rates have not been established. See the [Detection Guide](docs/detection-guide.md).
 
+This research contributed to PackClient detections published in the [Emerging Threats ruleset](https://community.emergingthreats.net/t/ruleset-update-summary-2026-10-01-v11302/3471).
+
 ## Scope and Limitations
 
 The available evidence does not identify the external `1RCP` peer, contain a delivered plugin binary, prove a bridge between `1RCP` and Core `PV10`, recover the server implementation, establish a complete real `1RCP` exchange, or establish why the real worker attempt failed.
