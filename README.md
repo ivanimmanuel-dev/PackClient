@@ -72,7 +72,7 @@ flowchart TD
 
 ## Tools
 
-The Launcher and Core protocol dissectors developed during this research were merged into Wireshark ([Launcher](https://github.com/wireshark/wireshark/commit/3accaea8ac3c29fcbb4c07d1083a824ac1cdeb63) , [Core](https://github.com/wireshark/wireshark/commit/c831c3acc8917cd1975c980727de864f0bab488d)).
+The [Launcher](https://github.com/wireshark/wireshark/commit/3accaea8ac3c29fcbb4c07d1083a824ac1cdeb63) and [Core](https://github.com/wireshark/wireshark/commit/c831c3acc8917cd1975c980727de864f0bab488d) dissectors from this research were merged into Wireshark.
 
 | Interface | Purpose |
 |---|---|
